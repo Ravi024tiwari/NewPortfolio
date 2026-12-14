@@ -1,0 +1,76 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#FBFBFA" rx="16"/>
+  <rect x="1" y="1" width="798" height="498" stroke="#E2DFD7" stroke-width="2" rx="15"/>
+
+  <!-- Top Window Header Bar -->
+  <rect x="0" y="0" width="800" height="44" fill="#F0EDE6" rx="16 16 0 0"/>
+  <circle cx="28" cy="22" r="5" fill="#D6D3CB"/>
+  <circle cx="44" cy="22" r="5" fill="#D6D3CB"/>
+  <circle cx="60" cy="22" r="5" fill="#D6D3CB"/>
+  <text x="80" y="26" font-family="monospace" font-size="11" fill="#7A7870" letter-spacing="1">AURA-CHAT.APP • REAL-TIME EVENT-DRIVEN MESSAGING</text>
+  <rect x="680" y="12" width="96" height="20" rx="10" fill="#7C3AED"/>
+  <text x="696" y="26" font-family="monospace" font-size="10" font-weight="bold" fill="#FFFFFF">LIVE DEMO</text>
+
+  <!-- Left: Live Chat UI Mockup -->
+  <rect x="36" y="70" width="450" height="390" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <rect x="36" y="70" width="450" height="48" rx="12 12 0 0" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="56" y="100" font-family="sans-serif" font-size="13" font-weight="bold" fill="#121212">AURA Real-Time Socket Room</text>
+  <rect x="310" y="84" width="156" height="20" rx="10" fill="#F3E8FF"/>
+  <text x="322" y="98" font-family="monospace" font-size="10" font-weight="bold" fill="#7C3AED">● 50+ ACTIVE SOCKETS</text>
+
+  <!-- Chat dialogue messages -->
+  <!-- Message 1 (Incoming) -->
+  <rect x="56" y="135" width="280" height="44" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="70" y="153" font-family="monospace" font-size="9" font-weight="bold" fill="#7C3AED">system@aura ~ node.event</text>
+  <text x="70" y="169" font-family="sans-serif" font-size="12" fill="#121212">Distributed socket room established with JWT</text>
+
+  <!-- Message 2 (Outgoing) -->
+  <rect x="186" y="190" width="280" height="44" rx="8" fill="#7C3AED"/>
+  <text x="200" y="208" font-family="monospace" font-size="9" font-weight="bold" fill="#E9D5FF">ravi@developer (Active)</text>
+  <text x="200" y="224" font-family="sans-serif" font-size="12" fill="#FFFFFF">&lt;100ms packet delivery verified across clients</text>
+
+  <!-- Message 3 (Incoming) -->
+  <rect x="56" y="245" width="240" height="44" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="70" y="263" font-family="monospace" font-size="9" font-weight="bold" fill="#10B981">peer@client (Typing...)</text>
+  <text x="70" y="279" font-family="sans-serif" font-size="12" fill="#121212">Typing broadcast received • 100% sync</text>
+
+  <!-- Security & JWT Hardening specs -->
+  <rect x="56" y="305" width="410" height="135" rx="8" fill="#FBFBFA" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="72" y="332" font-family="sans-serif" font-size="13" font-weight="bold" fill="#121212">HTTP-Only Cookie JWT Authentication</text>
+  <text x="72" y="356" font-family="monospace" font-size="11" fill="#5C5A55">• 10+ protected endpoints with strict CSRF &amp; XSS isolation</text>
+  <text x="72" y="378" font-family="monospace" font-size="11" fill="#5C5A55">• Live presence tracking with automated heartbeat timeouts</text>
+  <text x="72" y="400" font-family="monospace" font-size="11" fill="#5C5A55">• Event-driven MongoDB persistence for room conversation history</text>
+  <text x="72" y="422" font-family="monospace" font-size="10" font-weight="bold" fill="#7C3AED">Feb 2026 – Mar 2026 • Real-Time WebSockets</text>
+
+  <!-- Right: Architecture Column -->
+  <rect x="510" y="70" width="254" height="390" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  <rect x="510" y="70" width="254" height="42" rx="12 12 0 0" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="526" y="96" font-family="sans-serif" font-size="12" font-weight="bold" fill="#121212">System Architecture</text>
+  
+  <text x="526" y="135" font-family="monospace" font-size="11" font-weight="bold" fill="#7A7870">TECH STACK</text>
+  
+  <rect x="526" y="150" width="68" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="536" y="166" font-family="monospace" font-size="10" fill="#121212">React.js</text>
+
+  <rect x="602" y="150" width="68" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="612" y="166" font-family="monospace" font-size="10" fill="#121212">Node.js</text>
+
+  <rect x="526" y="182" width="78" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="536" y="198" font-family="monospace" font-size="10" fill="#121212">Express.js</text>
+
+  <rect x="612" y="182" width="76" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="622" y="198" font-family="monospace" font-size="10" font-weight="bold" fill="#7C3AED">Socket.io</text>
+
+  <rect x="526" y="214" width="76" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="536" y="230" font-family="monospace" font-size="10" fill="#121212">MongoDB</text>
+
+  <text x="526" y="270" font-family="monospace" font-size="11" font-weight="bold" fill="#7A7870">KEY ACHIEVEMENTS</text>
+  <text x="526" y="295" font-family="monospace" font-size="11" fill="#121212">✓ 50+ concurrent sockets</text>
+  <text x="526" y="320" font-family="monospace" font-size="11" fill="#121212">✓ &lt;100ms packet delivery</text>
+  <text x="526" y="345" font-family="monospace" font-size="11" fill="#121212">✓ Typing indicator broadcast</text>
+  <text x="526" y="370" font-family="monospace" font-size="11" fill="#121212">✓ HTTP-only JWT protection</text>
+
+  <rect x="526" y="405" width="220" height="38" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="540" y="429" font-family="monospace" font-size="10" font-weight="bold" fill="#7C3AED">GitHub Source Available ↗</text>
+</svg>

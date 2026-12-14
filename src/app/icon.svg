@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0d0d0c" stroke="#fa5b01" stroke-opacity="0.6" stroke-width="2.5" />
+  <circle cx="50" cy="14" r="3" fill="#efeeeb" />
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M17 15H34C42.2 15 47 19.3 47 26C47 31.3 43.7 34.8 38.4 36.1L47.5 49H38.8L30.8 36.8H25.2V49H17V15ZM25.2 21.4V30.6H33.4C37.1 30.6 39 28.8 39 26C39 23.2 37.1 21.4 33.4 21.4H25.2Z"
+    fill="#fa5b01"
+  />
+</svg>

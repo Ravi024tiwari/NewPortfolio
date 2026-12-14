@@ -1,0 +1,115 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#FBFBFA" rx="16"/>
+  <rect x="1" y="1" width="798" height="498" stroke="#E2DFD7" stroke-width="2" rx="15"/>
+
+  <!-- Top Window Header Bar -->
+  <rect x="0" y="0" width="800" height="44" fill="#F0EDE6" rx="16 16 0 0"/>
+  <circle cx="28" cy="22" r="5" fill="#D6D3CB"/>
+  <circle cx="44" cy="22" r="5" fill="#D6D3CB"/>
+  <circle cx="60" cy="22" r="5" fill="#D6D3CB"/>
+  <text x="80" y="26" font-family="monospace" font-size="11" fill="#7A7870" letter-spacing="1">BUSBOOKINGSERVICE.ONRENDER.COM • CONCURRENCY SEAT ENGINE</text>
+  <rect x="680" y="12" width="96" height="20" rx="10" fill="#2563EB"/>
+  <text x="696" y="26" font-family="monospace" font-size="10" font-weight="bold" fill="#FFFFFF">LIVE DEMO</text>
+
+  <!-- Left: Live Bus Layout & Seat Map -->
+  <rect x="36" y="70" width="450" height="390" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <rect x="36" y="70" width="450" height="48" rx="12 12 0 0" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="56" y="100" font-family="sans-serif" font-size="13" font-weight="bold" fill="#121212">40-Seat Real-Time Reservation Matrix</text>
+  <rect x="330" y="84" width="136" height="20" rx="10" fill="#EFF6FF"/>
+  <text x="342" y="98" font-family="monospace" font-size="10" font-weight="bold" fill="#2563EB">● REDIS 5-MIN TTL</text>
+
+  <!-- Seat Status Legend -->
+  <circle cx="60" cy="140" r="5" fill="#10B981"/>
+  <text x="72" y="144" font-family="monospace" font-size="10" fill="#5C5A55">Available</text>
+  
+  <circle cx="160" cy="140" r="5" fill="#E05320"/>
+  <text x="172" y="144" font-family="monospace" font-size="10" fill="#5C5A55">Locked (TTL)</text>
+  
+  <circle cx="270" cy="140" r="5" fill="#121212"/>
+  <text x="282" y="144" font-family="monospace" font-size="10" fill="#5C5A55">Booked</text>
+
+  <!-- 4-Row Seat Layout -->
+  <!-- Row 1 -->
+  <rect x="56" y="165" width="40" height="34" rx="6" fill="#10B981"/>
+  <text x="68" y="186" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">1A</text>
+  <rect x="104" y="165" width="40" height="34" rx="6" fill="#121212"/>
+  <text x="116" y="186" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">1B</text>
+  
+  <rect x="194" y="165" width="40" height="34" rx="6" fill="#E05320"/>
+  <text x="206" y="186" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">1C</text>
+  <rect x="242" y="165" width="40" height="34" rx="6" fill="#10B981"/>
+  <text x="254" y="186" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">1D</text>
+
+  <!-- Row 2 -->
+  <rect x="56" y="210" width="40" height="34" rx="6" fill="#10B981"/>
+  <text x="68" y="231" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">2A</text>
+  <rect x="104" y="210" width="40" height="34" rx="6" fill="#10B981"/>
+  <text x="116" y="231" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">2B</text>
+  
+  <rect x="194" y="210" width="40" height="34" rx="6" fill="#121212"/>
+  <text x="206" y="231" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">2C</text>
+  <rect x="242" y="210" width="40" height="34" rx="6" fill="#10B981"/>
+  <text x="254" y="231" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">2D</text>
+
+  <!-- Row 3 -->
+  <rect x="56" y="255" width="40" height="34" rx="6" fill="#121212"/>
+  <text x="68" y="276" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">3A</text>
+  <rect x="104" y="255" width="40" height="34" rx="6" fill="#E05320"/>
+  <text x="116" y="276" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">3B</text>
+  
+  <rect x="194" y="255" width="40" height="34" rx="6" fill="#10B981"/>
+  <text x="206" y="276" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">3C</text>
+  <rect x="242" y="255" width="40" height="34" rx="6" fill="#10B981"/>
+  <text x="254" y="276" font-family="monospace" font-size="10" font-weight="bold" fill="#FFF">3D</text>
+
+  <!-- Live Concurrency Telemetry Box -->
+  <rect x="306" y="165" width="160" height="124" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="318" y="188" font-family="monospace" font-size="10" fill="#7A7870">LIVE TELEMETRY</text>
+  <text x="318" y="212" font-family="sans-serif" font-size="16" font-weight="bold" fill="#121212">60+ Checkouts</text>
+  <text x="318" y="234" font-family="monospace" font-size="10" fill="#2563EB">&lt;150ms WebSocket</text>
+  <text x="318" y="256" font-family="monospace" font-size="10" font-weight="bold" fill="#10B981">0 Double-Bookings</text>
+  <text x="318" y="276" font-family="monospace" font-size="9" fill="#7A7870">Zero Race Conditions</text>
+
+  <!-- Summary banner at bottom of card -->
+  <rect x="56" y="310" width="410" height="130" rx="8" fill="#FBFBFA" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="72" y="336" font-family="sans-serif" font-size="13" font-weight="bold" fill="#121212">SSR Passenger &amp; Admin Routing</text>
+  <text x="72" y="360" font-family="monospace" font-size="11" fill="#5C5A55">• 12+ REST endpoints consolidating fleet management</text>
+  <text x="72" y="382" font-family="monospace" font-size="11" fill="#5C5A55">• WebSocket seat lock sync across 40+ seat configurations</text>
+  <text x="72" y="404" font-family="monospace" font-size="11" fill="#5C5A55">• Redis atomic lock acquisition with automated TTL expiration</text>
+  <text x="72" y="426" font-family="monospace" font-size="10" font-weight="bold" fill="#2563EB">Aug 2026 • Full-Stack Distributed Project</text>
+
+  <!-- Right: Architecture Column -->
+  <rect x="510" y="70" width="254" height="390" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  <rect x="510" y="70" width="254" height="42" rx="12 12 0 0" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="526" y="96" font-family="sans-serif" font-size="12" font-weight="bold" fill="#121212">System Architecture</text>
+  
+  <text x="526" y="135" font-family="monospace" font-size="11" font-weight="bold" fill="#7A7870">TECH STACK</text>
+  
+  <rect x="526" y="150" width="68" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="536" y="166" font-family="monospace" font-size="10" fill="#121212">Next.js</text>
+
+  <rect x="602" y="150" width="82" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="612" y="166" font-family="monospace" font-size="10" fill="#121212">TypeScript</text>
+
+  <rect x="526" y="182" width="68" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="536" y="198" font-family="monospace" font-size="10" fill="#121212">Node.js</text>
+
+  <rect x="602" y="182" width="60" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="612" y="198" font-family="monospace" font-size="10" font-weight="bold" fill="#E05320">Redis</text>
+
+  <rect x="670" y="182" width="82" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="680" y="198" font-family="monospace" font-size="10" fill="#121212">Socket.io</text>
+
+  <rect x="526" y="214" width="76" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="536" y="230" font-family="monospace" font-size="10" fill="#121212">MongoDB</text>
+
+  <text x="526" y="270" font-family="monospace" font-size="11" font-weight="bold" fill="#7A7870">KEY ACHIEVEMENTS</text>
+  <text x="526" y="295" font-family="monospace" font-size="11" fill="#121212">✓ Zero race conditions</text>
+  <text x="526" y="320" font-family="monospace" font-size="11" fill="#121212">✓ &lt;150ms state propagation</text>
+  <text x="526" y="345" font-family="monospace" font-size="11" fill="#121212">✓ 60+ simultaneous carts</text>
+  <text x="526" y="370" font-family="monospace" font-size="11" fill="#121212">✓ Automated seat rollback</text>
+
+  <rect x="526" y="405" width="220" height="38" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="540" y="429" font-family="monospace" font-size="10" font-weight="bold" fill="#2563EB">GitHub &amp; Live Available ↗</text>
+</svg>

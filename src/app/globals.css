@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #efeeeb;
+  --ink: #0a0a0a;
+  --muted: #6b6a66;
+  --muted2: #858481;
+  --line: rgba(10, 10, 10, 0.14);
+  --line-strong: rgba(10, 10, 10, 0.28);
+  --inv-bg: #0d0d0c;
+  --inv-ink: #efeeeb;
+  --inv-muted: #8f8e8a;
+  --inv-line: rgba(239, 238, 235, 0.16);
+  --accent: #fa5b01;
+  --accent-hover: #d44d00;
+  --card-bg: #ffffff;
+  --card-border: rgba(10, 10, 10, 0.12);
+  --dot: rgba(10, 10, 10, 0.08);
+}
+
+[data-theme="dark"] {
+  --bg: #0d0d0c;
+  --ink: #efeeeb;
+  --muted: #8f8e8a;
+  --muted2: #6e6d69;
+  --line: rgba(239, 238, 235, 0.14);
+  --line-strong: rgba(239, 238, 235, 0.28);
+  --inv-bg: #141312;
+  --inv-ink: #efeeeb;
+  --inv-muted: #8f8e8a;
+  --inv-line: rgba(239, 238, 235, 0.16);
+  --accent: #fa5b01;
+  --accent-hover: #ff782d;
+  --card-bg: #181716;
+  --card-border: rgba(239, 238, 235, 0.14);
+  --dot: rgba(239, 238, 235, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  transition: background-color 0.4s ease, color 0.4s ease;
+  overflow-x: hidden;
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+::selection {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+/* Running Marquee & Horizontal Stack Tickers */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-reverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 36s linear infinite;
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marquee-reverse 36s linear infinite;
+}
+
+.animate-marquee:hover,
+.animate-marquee-reverse:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle dot grid pattern */
+.bg-dot-pattern {
+  background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Luxury card styling */
+.editorial-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+}
+
+.editorial-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px -4px rgba(0, 0, 0, 0.08);
+  border-color: var(--accent);
+}
+
+/* Fluid Interactive Custom Cursor (Dribbble Reference) */
+@media (pointer: fine) {
+  html.has-custom-cursor,
+  html.has-custom-cursor body,
+  html.has-custom-cursor a,
+  html.has-custom-cursor button,
+  html.has-custom-cursor [role="button"],
+  html.has-custom-cursor .cursor-pointer,
+  html.has-custom-cursor input[type="submit"],
+  html.has-custom-cursor input[type="button"] {
+    cursor: none !important;
+  }
+}
+

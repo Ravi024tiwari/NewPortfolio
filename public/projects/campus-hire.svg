@@ -1,0 +1,98 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Clean Alabaster Background -->
+  <rect width="800" height="500" fill="#FBFBFA" rx="16"/>
+  <rect x="1" y="1" width="798" height="498" stroke="#E2DFD7" stroke-width="2" rx="15"/>
+  
+  <!-- Subtle Grid Pattern -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ECE8E1" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Top Window Header Bar -->
+  <rect x="0" y="0" width="800" height="44" fill="#F0EDE6" rx="16 16 0 0"/>
+  <circle cx="28" cy="22" r="5" fill="#D6D3CB"/>
+  <circle cx="44" cy="22" r="5" fill="#D6D3CB"/>
+  <circle cx="60" cy="22" r="5" fill="#D6D3CB"/>
+  <text x="80" y="26" font-family="monospace" font-size="11" fill="#7A7870" letter-spacing="1">CAMPUS-HIRE.ONRENDER.COM • AI PLACEMENT PORTAL</text>
+  <rect x="680" y="12" width="96" height="20" rx="10" fill="#E05320"/>
+  <text x="696" y="26" font-family="monospace" font-size="10" font-weight="bold" fill="#FFFFFF">LIVE DEMO</text>
+
+  <!-- Left: AI Resume Match Engine Card -->
+  <rect x="36" y="70" width="440" height="390" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <rect x="36" y="70" width="440" height="48" rx="12 12 0 0" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="56" y="100" font-family="sans-serif" font-size="13" font-weight="bold" fill="#121212">AI Candidate Evaluation Dashboard</text>
+  <rect x="360" y="84" width="96" height="20" rx="10" fill="#E8F5E9"/>
+  <text x="372" y="98" font-family="monospace" font-size="10" font-weight="bold" fill="#2E7D32">● 88% MATCH</text>
+
+  <!-- Candidate Details Mockup -->
+  <text x="56" y="145" font-family="sans-serif" font-size="18" font-weight="bold" fill="#121212">Candidate: Alex Morgan (CSE)</text>
+  <text x="56" y="168" font-family="monospace" font-size="11" fill="#7A7870">Applied for: SDE 1 (Distributed Systems) • Groq Llama 3.3 70B</text>
+
+  <!-- Score Breakdown Bars -->
+  <text x="56" y="210" font-family="monospace" font-size="11" fill="#5C5A55">CORE ALGORITHMS &amp; DS</text>
+  <rect x="56" y="220" width="390" height="8" rx="4" fill="#EAE7DF"/>
+  <rect x="56" y="220" width="370" height="8" rx="4" fill="#E05320"/>
+  <text x="415" y="210" font-family="monospace" font-size="11" font-weight="bold" fill="#E05320">95%</text>
+
+  <text x="56" y="255" font-family="monospace" font-size="11" fill="#5C5A55">SYSTEM DESIGN &amp; DATABASE</text>
+  <rect x="56" y="265" width="390" height="8" rx="4" fill="#EAE7DF"/>
+  <rect x="56" y="265" width="340" height="8" rx="4" fill="#121212"/>
+  <text x="415" y="255" font-family="monospace" font-size="11" font-weight="bold" fill="#121212">87%</text>
+
+  <text x="56" y="300" font-family="monospace" font-size="11" fill="#5C5A55">AI &amp; FRAMEWORKS FIT</text>
+  <rect x="56" y="310" width="390" height="8" rx="4" fill="#EAE7DF"/>
+  <rect x="56" y="310" width="320" height="8" rx="4" fill="#5C5A55"/>
+  <text x="415" y="300" font-family="monospace" font-size="11" font-weight="bold" fill="#5C5A55">82%</text>
+
+  <!-- Stat highlight pills -->
+  <rect x="56" y="340" width="180" height="50" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="70" y="362" font-family="monospace" font-size="10" fill="#7A7870">PROCESSING SPEED</text>
+  <text x="70" y="380" font-family="sans-serif" font-size="14" font-weight="bold" fill="#E05320">&lt; 3.0 Seconds</text>
+
+  <rect x="250" y="340" width="196" height="50" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="264" y="362" font-family="monospace" font-size="10" fill="#7A7870">MANUAL EFFORT CUT</text>
+  <text x="264" y="380" font-family="sans-serif" font-size="14" font-weight="bold" fill="#121212">~60% Reduced</text>
+
+  <rect x="56" y="405" width="390" height="36" rx="6" fill="#FBFBFA" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="70" y="428" font-family="monospace" font-size="11" fill="#5C5A55">Zod Schema Validated • PostgreSQL Score Cache Active</text>
+
+  <!-- Right: Architecture Highlights & Metrics Column -->
+  <rect x="500" y="70" width="264" height="190" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  <rect x="500" y="70" width="264" height="42" rx="12 12 0 0" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="516" y="96" font-family="sans-serif" font-size="12" font-weight="bold" fill="#121212">4-Tier Multi-Tenant Portal</text>
+  
+  <text x="516" y="135" font-family="monospace" font-size="11" fill="#121212">• 80+ Concurrent Profiles</text>
+  <text x="516" y="160" font-family="monospace" font-size="11" fill="#121212">• 15+ Active Hiring Drives</text>
+  <text x="516" y="185" font-family="monospace" font-size="11" fill="#121212">• Kanban Stage Tracking</text>
+  <text x="516" y="210" font-family="monospace" font-size="11" fill="#121212">• Automated 1-Click Offer PDF</text>
+  <text x="516" y="235" font-family="monospace" font-size="10" fill="#E05320">~70% Fewer Redundant API Calls</text>
+
+  <!-- Tech Stack Chips Box -->
+  <rect x="500" y="280" width="264" height="180" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="516" y="310" font-family="monospace" font-size="11" font-weight="bold" fill="#7A7870">ENGINEERING STACK</text>
+  
+  <rect x="516" y="325" width="68" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="526" y="341" font-family="monospace" font-size="10" fill="#121212">Next.js</text>
+
+  <rect x="592" y="325" width="82" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="602" y="341" font-family="monospace" font-size="10" fill="#121212">TypeScript</text>
+
+  <rect x="682" y="325" width="70" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="692" y="341" font-family="monospace" font-size="10" fill="#121212">Prisma</text>
+
+  <rect x="516" y="358" width="82" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="526" y="374" font-family="monospace" font-size="10" fill="#121212">PostgreSQL</text>
+
+  <rect x="606" y="358" width="80" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="616" y="374" font-family="monospace" font-size="10" fill="#121212">LangChain</text>
+
+  <rect x="516" y="391" width="126" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="526" y="407" font-family="monospace" font-size="10" fill="#E05320">Groq Llama 3.3 70B</text>
+
+  <rect x="516" y="425" width="232" height="22" rx="4" fill="#F6F5F0"/>
+  <text x="526" y="440" font-family="monospace" font-size="10" fill="#7A7870">Sep 2026 – Present • Production</text>
+</svg>

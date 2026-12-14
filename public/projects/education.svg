@@ -1,0 +1,75 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#FBFBFA" rx="16"/>
+  <rect x="1" y="1" width="798" height="498" stroke="#E2DFD7" stroke-width="2" rx="15"/>
+
+  <!-- Top Window Header Bar -->
+  <rect x="0" y="0" width="800" height="44" fill="#F0EDE6" rx="16 16 0 0"/>
+  <circle cx="28" cy="22" r="5" fill="#D6D3CB"/>
+  <circle cx="44" cy="22" r="5" fill="#D6D3CB"/>
+  <circle cx="60" cy="22" r="5" fill="#D6D3CB"/>
+  <text x="80" y="26" font-family="monospace" font-size="11" fill="#7A7870" letter-spacing="1">GGU.AC.IN • CENTRAL UNIVERSITY • CP/DSA TEAM LEAD</text>
+  <rect x="680" y="12" width="96" height="20" rx="10" fill="#E05320"/>
+  <text x="696" y="26" font-family="monospace" font-size="10" font-weight="bold" fill="#FFFFFF">VERIFIED</text>
+
+  <!-- Left: B.Tech CSE & Academic Metrics -->
+  <rect x="36" y="70" width="450" height="390" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <rect x="36" y="70" width="450" height="48" rx="12 12 0 0" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="56" y="100" font-family="sans-serif" font-size="13" font-weight="bold" fill="#121212">Guru Ghasidas Central University (GGU)</text>
+  <rect x="340" y="84" width="126" height="20" rx="10" fill="#FFF7ED"/>
+  <text x="352" y="98" font-family="monospace" font-size="10" font-weight="bold" fill="#E05320">CGPA: 8.64 / 10</text>
+
+  <!-- Degree & Details -->
+  <text x="56" y="145" font-family="sans-serif" font-size="18" font-weight="bold" fill="#121212">B.Tech in Computer Science &amp; Engineering</text>
+  <text x="56" y="168" font-family="monospace" font-size="11" fill="#7A7870">Bilaspur, Chhattisgarh, India • 2023 – Expected 2027</text>
+
+  <!-- Core CS Foundation Pills -->
+  <text x="56" y="200" font-family="monospace" font-size="10" font-weight="bold" fill="#7A7870">CORE CS COURSEWORK</text>
+  <rect x="56" y="212" width="130" height="26" rx="13" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="68" y="229" font-family="monospace" font-size="10" fill="#121212">Data Structures</text>
+
+  <rect x="194" y="212" width="130" height="26" rx="13" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="206" y="229" font-family="monospace" font-size="10" fill="#121212">Algorithm Analysis</text>
+
+  <rect x="332" y="212" width="124" height="26" rx="13" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="344" y="229" font-family="monospace" font-size="10" fill="#121212">Operating Systems</text>
+
+  <rect x="56" y="246" width="110" height="26" rx="13" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="68" y="263" font-family="monospace" font-size="10" fill="#121212">DBMS &amp; SQL</text>
+
+  <rect x="174" y="246" width="140" height="26" rx="13" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="186" y="263" font-family="monospace" font-size="10" fill="#121212">Computer Networks</text>
+
+  <rect x="322" y="246" width="134" height="26" rx="13" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="334" y="263" font-family="monospace" font-size="10" fill="#121212">OOP Principles</text>
+
+  <!-- Leadership Box -->
+  <rect x="56" y="290" width="410" height="150" rx="8" fill="#FBFBFA" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="72" y="316" font-family="sans-serif" font-size="13" font-weight="bold" fill="#121212">CP/DSA Team Lead — GeeksforGeeks Chapter</text>
+  <text x="72" y="338" font-family="monospace" font-size="10" fill="#E05320">Aug 2025 – May 2026 • GGU Student Chapter</text>
+  <text x="72" y="362" font-family="monospace" font-size="11" fill="#5C5A55">• Mentored 100+ university students in algorithms and problem-solving</text>
+  <text x="72" y="384" font-family="monospace" font-size="11" fill="#5C5A55">• Spearheaded weekly competitive programming review sessions</text>
+  <text x="72" y="406" font-family="monospace" font-size="11" fill="#5C5A55">• Senior Secondary: 93.0% • Secondary: 89.0% (Maharishi Vidya Mandir)</text>
+  <text x="72" y="426" font-family="monospace" font-size="10" font-weight="bold" fill="#10B981">Academic Discipline &amp; Mentorship Lead</text>
+
+  <!-- Right: LeetCode & Problem Solving Stats -->
+  <rect x="510" y="70" width="254" height="390" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  <rect x="510" y="70" width="254" height="42" rx="12 12 0 0" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="526" y="96" font-family="sans-serif" font-size="12" font-weight="bold" fill="#121212">Competitive Rigor</text>
+  
+  <text x="526" y="135" font-family="monospace" font-size="10" fill="#7A7870">LEETCODE METRICS</text>
+  <text x="526" y="165" font-family="sans-serif" font-size="24" font-weight="bold" fill="#E05320">800+ Solved</text>
+  <text x="526" y="185" font-family="monospace" font-size="11" fill="#5C5A55">1700+ Contest Rating</text>
+
+  <rect x="526" y="202" width="220" height="38" rx="8" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1"/>
+  <text x="538" y="225" font-family="monospace" font-size="10" font-weight="bold" fill="#C2410C">🔥 500-Day Streak Active</text>
+
+  <text x="526" y="270" font-family="monospace" font-size="10" font-weight="bold" fill="#7A7870">CORE STRENGTHS</text>
+  <text x="526" y="295" font-family="monospace" font-size="11" fill="#121212">• Graph Algorithms (BFS/DFS)</text>
+  <text x="526" y="320" font-family="monospace" font-size="11" fill="#121212">• Dynamic Programming (DP)</text>
+  <text x="526" y="345" font-family="monospace" font-size="11" fill="#121212">• Space-Time Optimization</text>
+  <text x="526" y="370" font-family="monospace" font-size="11" fill="#121212">• Tree &amp; Heap Data Structures</text>
+
+  <rect x="526" y="405" width="220" height="38" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="538" y="429" font-family="monospace" font-size="10" font-weight="bold" fill="#121212">LeetCode &amp; GFG Profiles ↗</text>
+</svg>

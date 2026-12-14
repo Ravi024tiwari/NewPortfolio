@@ -1,0 +1,91 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#FBFBFA" rx="16"/>
+  <rect x="1" y="1" width="798" height="498" stroke="#E2DFD7" stroke-width="2" rx="15"/>
+
+  <!-- Top Window Header Bar -->
+  <rect x="0" y="0" width="800" height="44" fill="#F0EDE6" rx="16 16 0 0"/>
+  <circle cx="28" cy="22" r="5" fill="#D6D3CB"/>
+  <circle cx="44" cy="22" r="5" fill="#D6D3CB"/>
+  <circle cx="60" cy="22" r="5" fill="#D6D3CB"/>
+  <text x="80" y="26" font-family="monospace" font-size="11" fill="#7A7870" letter-spacing="1">LOCAL-SERVICE-MANAGEMENT.VERCEL.APP • 3-TIER MARKETPLACE</text>
+  <rect x="680" y="12" width="96" height="20" rx="10" fill="#059669"/>
+  <text x="696" y="26" font-family="monospace" font-size="10" font-weight="bold" fill="#FFFFFF">LIVE DEMO</text>
+
+  <!-- Left: Geo-Discovery Radar & Booking Dispatch -->
+  <rect x="36" y="70" width="450" height="390" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <rect x="36" y="70" width="450" height="48" rx="12 12 0 0" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="56" y="100" font-family="sans-serif" font-size="13" font-weight="bold" fill="#121212">MongoDB 2dsphere Spatial Aggregation</text>
+  <rect x="320" y="84" width="146" height="20" rx="10" fill="#ECFDF5"/>
+  <text x="332" y="98" font-family="monospace" font-size="10" font-weight="bold" fill="#059669">● &lt;120MS QUERY LATENCY</text>
+
+  <!-- Geo Radar Canvas Mockup -->
+  <rect x="56" y="135" width="220" height="170" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  
+  <!-- Radar concentric circles -->
+  <circle cx="166" cy="220" r="70" stroke="#D1FAE5" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="166" cy="220" r="45" stroke="#A7F3D0" stroke-width="1.5"/>
+  <circle cx="166" cy="220" r="20" stroke="#6EE7B7" stroke-width="1.5"/>
+  
+  <!-- Center marker -->
+  <circle cx="166" cy="220" r="5" fill="#E05320"/>
+  <text x="176" y="224" font-family="monospace" font-size="9" font-weight="bold" fill="#E05320">YOU</text>
+
+  <!-- Provider pins -->
+  <circle cx="130" cy="190" r="4" fill="#059669"/>
+  <text x="138" y="193" font-family="monospace" font-size="8" fill="#059669">5km</text>
+
+  <circle cx="195" cy="180" r="4" fill="#059669"/>
+  <text x="203" y="183" font-family="monospace" font-size="8" fill="#059669">18km</text>
+
+  <circle cx="150" cy="265" r="4" fill="#059669"/>
+  <text x="158" y="268" font-family="monospace" font-size="8" fill="#059669">32km</text>
+
+  <!-- Right of Radar: Marketplace Security Metrics -->
+  <rect x="290" y="135" width="176" height="170" rx="8" fill="#FBFBFA" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="304" y="160" font-family="monospace" font-size="10" font-weight="bold" fill="#7A7870">PAYMENT INTEGRITY</text>
+  <text x="304" y="182" font-family="sans-serif" font-size="15" font-weight="bold" fill="#121212">100% HMAC Verified</text>
+  <text x="304" y="202" font-family="monospace" font-size="10" fill="#059669">Razorpay Webhooks</text>
+  
+  <text x="304" y="235" font-family="monospace" font-size="10" font-weight="bold" fill="#7A7870">CONCURRENT CAPACITY</text>
+  <text x="304" y="258" font-family="sans-serif" font-size="15" font-weight="bold" fill="#121212">75+ Active Users</text>
+  <text x="304" y="278" font-family="monospace" font-size="10" fill="#5C5A55">3-Tier RBAC Lifecycle</text>
+
+  <!-- Bottom details -->
+  <rect x="56" y="320" width="410" height="120" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="72" y="348" font-family="sans-serif" font-size="13" font-weight="bold" fill="#121212">Admin, Provider &amp; Customer Architecture</text>
+  <text x="72" y="372" font-family="monospace" font-size="11" fill="#5C5A55">• Dynamic job-dispatch lifecycles with stateful status transitions</text>
+  <text x="72" y="394" font-family="monospace" font-size="11" fill="#5C5A55">• Geospatial range indexing across 5–50km service perimeters</text>
+  <text x="72" y="416" font-family="monospace" font-size="10" font-weight="bold" fill="#059669">May 2026 – Jun 2026 • Full-Stack Production System</text>
+
+  <!-- Right: Architecture Column -->
+  <rect x="510" y="70" width="254" height="390" rx="12" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1"/>
+  <rect x="510" y="70" width="254" height="42" rx="12 12 0 0" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="526" y="96" font-family="sans-serif" font-size="12" font-weight="bold" fill="#121212">System Architecture</text>
+  
+  <text x="526" y="135" font-family="monospace" font-size="11" font-weight="bold" fill="#7A7870">TECH STACK</text>
+  
+  <rect x="526" y="150" width="68" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="536" y="166" font-family="monospace" font-size="10" fill="#121212">Next.js</text>
+
+  <rect x="602" y="150" width="82" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="612" y="166" font-family="monospace" font-size="10" fill="#121212">TypeScript</text>
+
+  <rect x="526" y="182" width="78" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="536" y="198" font-family="monospace" font-size="10" fill="#121212">Express.js</text>
+
+  <rect x="612" y="182" width="76" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="622" y="198" font-family="monospace" font-size="10" fill="#121212">MongoDB</text>
+
+  <rect x="526" y="214" width="78" height="24" rx="12" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="536" y="230" font-family="monospace" font-size="10" font-weight="bold" fill="#059669">Razorpay</text>
+
+  <text x="526" y="270" font-family="monospace" font-size="11" font-weight="bold" fill="#7A7870">KEY ACHIEVEMENTS</text>
+  <text x="526" y="295" font-family="monospace" font-size="11" fill="#121212">✓ 75+ simultaneous users</text>
+  <text x="526" y="320" font-family="monospace" font-size="11" fill="#121212">✓ &lt;120ms spatial lookup</text>
+  <text x="526" y="345" font-family="monospace" font-size="11" fill="#121212">✓ 5–50 km adaptive radius</text>
+  <text x="526" y="370" font-family="monospace" font-size="11" fill="#121212">✓ Server-side HMAC secrets</text>
+
+  <rect x="526" y="405" width="220" height="38" rx="8" fill="#F6F5F0" stroke="#E2DFD7" stroke-width="1"/>
+  <text x="540" y="429" font-family="monospace" font-size="10" font-weight="bold" fill="#059669">GitHub &amp; Vercel Live ↗</text>
+</svg>
